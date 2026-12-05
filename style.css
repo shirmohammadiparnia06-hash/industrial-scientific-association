@@ -1,0 +1,174 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    direction: rtl;
+    margin: auto;
+   background-color:#fffcfb !important ;
+   font-family: peste;
+   overflow-x: hidden;
+}
+.main-about{
+    margin-bottom: 150px;
+}
+.industrial-management-atu{
+    margin-right: 30%;
+}
+
+color{
+    کد رنگ:
+#37215f  اصلی
+#cbb0e8  کمرنگ‌
+#e6ddf7  خیلی روشن
+#b5b3ba  خاکستری خنثی 
+#fffcfb  white
+}
+.h1-about{
+    color: #37215f;
+}
+.h1-chef{
+color: #37215f;
+font-size: 25px;
+}
+.p-story{
+    font-size: 20px;
+    margin: auto;
+    margin-right: 100px;
+     margin-left: 100px;
+     text-align: justify;
+}
+/* .div-parent-why{
+    overflow-x: scroll;
+} */
+.div-why{
+      font-size: 20px;
+     border-radius: 20px;
+     box-shadow: 5px 5px 10px #37215f;
+      height: 100px;
+}
+.chef-name{
+    font-size: 25px;
+    direction: ltr;
+    color: #37215f !important;
+   box-shadow: 2px 2px 10px #cbb0e8;
+}
+.chef-name:hover{
+    background-color: #c2c0ba;
+    border: #c2c0ba;
+    box-shadow: 2px 2px 10px #37215f;
+    color: #cbb0e8;
+}
+
+.p-chef{
+    font-size: 20px;
+   text-align: justify;
+}
+.sec-chef img{
+    border-radius: 20px;
+}
+.div-sec4{
+    font-size: 20px;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px #37215f;
+   
+}
+.arman-pic{
+    border-radius: 20px;
+}
+
+.sec-5{
+    border-radius: 20px;
+    box-shadow: 5px 5px 20px #cbb0e8;
+}
+.h2-manager{
+    color: #cbb0e8;
+}
+/* ----------------------- */
+#div-sec-2{
+    overflow: scroll;
+}
+.div-doreh{
+    border-radius: 10px;
+  box-shadow:1px 1px 10px #37215f;
+}
+.img-sec-2{
+    border-radius: 20px;
+}
+.img-sec-2:hover{
+    filter: grayscale(1.1);
+}
+.btn-sec-2{
+    background-color: #37215f;
+    color: #cbb0e8;
+    border-radius: 10px;
+}
+.btn-sec-2:hover{
+    background-color: #cbb0e8;
+    border: #37215f;
+    color: #37215f;
+}
+.div2-sec-2{
+    text-align: center;
+    color: #37215f;
+}
+/* -----------------------section3---------------------- */
+#section3{
+    box-shadow:1px 1px 20px #2c308a;
+     background-color: #ffffff;
+    border-radius: 20px;
+}
+#section3 img{
+    border-radius:20px ;
+}
+.div-sec-3{
+    background-color: #2c308a;
+    border-radius: 20px;
+    padding:8% 10px;
+    text-align: center;
+}
+.div-sec-3 button{
+    background-color: #2c308a;
+    color: #c8dfe2;
+}
+.div-sec-3 button:hover{
+    background-color: #c8dfe2;
+    color: #2c308a;
+}
+/* ----------------------------------footer--------------------------------------------- */
+footer{
+    height: 20px !important;
+   border-top: 2px solid #d369661b;
+   /* margin-top: -100px !important; */
+     width: 100%;
+    height: 45px;
+   border-top: 2px solid #d3696633;
+   margin-top: -100px;
+}
+
+.footer-div{
+    height: 20px;
+    width: 20%;
+        display: flex;
+    margin-right: 45%;
+    padding: 6px;
+}
+@media screen and (max-width:768px) {
+    .footer-div{
+    height: 20px;
+    width: 20%;
+        display: flex;
+    margin-right: 35% !important;
+    padding: 6px;
+}
+}
+.element-footer{
+    padding-right: 20px;
+    font-size: 25px;
+    color: #861b17;
+}
+.element-footer:hover{
+    color: #d36a66;
+      transition-duration: 1s;
+}
