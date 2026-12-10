@@ -1,0 +1,28 @@
+@font-face {
+    font-family: iranyekan;
+    src: url(fonts/IRANYekanX-Medium.woff);
+}
+@font-face {
+    font-family: dang;
+    src: url(fonts/Dang-Short.ttf);
+}
+@font-face {
+    font-family: pesteh;
+    src: url(fonts/Pesteh-Regular.ttf);
+}
+@font-face {
+    font-family: azarshiva;
+    src: url(fonts/azarShiva.ttf);
+}
+@font-face {
+    font-family: shabnam;
+    src: url(fonts/Shabnam.ttf);
+}
+@font-face {
+    font-family: neziri;
+    src: url(fonts/Neirizi.ttf);
+}
+@font-face {
+    font-family: Azar;
+    src: url(fonts/Azar.ttf);
+}
