@@ -67,30 +67,53 @@ nav{
 /* --------------------------------------sec2------------------------------------------- */
 #question{
     color:#37215f ;
+ 
 }
 #btn1{
 background-color: #37215f;
 color: #e6ddf7 ;
+
 }
 #btn2{
    background-color: #e6ddf7 ; 
    color: #37215f;
+
 }
 #btn3{
    background-color:#37215f ; 
    color: #e6ddf7 ;
+
 }
 #btn4{
     background-color: #e6ddf7 ;
     color: #37215f;
+   
 }
 .div1{
 background-color: #37215f;
 color: #e6ddf7;
+
 }
 .div2{
 background-color: #e6ddf7;
 color: #37215f;
+
+}
+.div3{
+    background-color:#37215f69;
+    margin: auto;
+    border-radius: 20px;
+    color: #37215f;
+    box-shadow: 1px 1px 10px #cbb0e8;
+    text-align: justify;
+    
+}
+.div4{
+    background-color: #e6ddf75a;
+     margin: auto;
+    border-radius: 20px;
+        text-align: justify;
+        color: #e6ddf7;
 }
 /* -----------------------------------------------sec3------------------------------------------ */
 #section3{
