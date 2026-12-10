@@ -115,6 +115,15 @@ color: #37215f;
         text-align: justify;
         color: #e6ddf7;
 }
+#btn-form{
+    background-color: #37215f;
+    margin-right: 25%;
+}
+#btn-form-a
+{
+    color: #e6ddf7;
+    text-decoration: none;
+}
 /* -----------------------------------------------sec3------------------------------------------ */
 #section3{
     box-shadow:5px 5px 30px #cbb0e8;
