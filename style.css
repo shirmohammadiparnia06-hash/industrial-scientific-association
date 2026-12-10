@@ -7,7 +7,7 @@ body{
     direction: rtl;
     margin: auto;
     background-color: #efece9 !important;
-   font-family: iranyekan;
+font-family: iranyekan !important;
    overflow-x: hidden;
 }
 nav{
